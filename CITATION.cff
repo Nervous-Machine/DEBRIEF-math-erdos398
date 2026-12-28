@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "DEBRIEF-math-erdos398: DEBRIEF record of The claimed solutions of Erdős Problem #398 (the Brocard–Ramanujan problem: factorials one less than a square)"
+message: "Cite this record by version. Contributors of record are listed as authors; each is credited for the cycles they contributed."
+type: dataset
+version: 0.1.0
+date-released: 2026-12-28
+license: CC-BY-4.0
+repository-code: https://github.com/Nervous-Machine/DEBRIEF-math-erdos398
+authors:
+  - family-names: Bennett
+    given-names: Heidi
+    affiliation: Nervous Machine
+    # opened the record at tier zero (2026-12-28), with Claude Code as the operating agent

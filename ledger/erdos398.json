@@ -1,0 +1,318 @@
+{
+ "missions": [
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos398-2026-12",
+   "pod": "DEBRIEF-math-erdos398",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "title": "The claimed solutions of Erdős Problem #398 (the Brocard–Ramanujan problem: factorials one less than a square)",
+   "kind": "audit",
+   "protocol_version": "0.1.0",
+   "claim_rule_met": false,
+   "label": "Erdős #398",
+   "area": "Number theory: factorials",
+   "rests_on": "an arXiv paper and two independent Lean developments, each using a height inequality from OpenAI's December 2026 release",
+   "pods": [
+    "DEBRIEF-math-erdos398"
+   ],
+   "began": "2026-12-28",
+   "status": "active",
+   "record_quality": "full_ledger",
+   "record_note": "Opened at tier zero: the claim and its artifacts are pinned, the gaps are drawn, nothing has been run or read by Nervous Machine.",
+   "record_limits": [
+    "Nothing in this record has been checked by Nervous Machine or by anyone independent of the claimants; every item is an open gap."
+   ],
+   "scope_limits": [
+    "Nervous Machine keeps score of the checks; it does not check the mathematics line by line.",
+    "Public record through 2026-12-28."
+   ],
+   "opening": {
+    "spoken": "This record covers the claimed solution of Erdős problem #398: what has been claimed, what it rests on, and what would have to be checked by whom."
+   },
+   "short_version": {
+    "spoken": "Brocard in 1876 and Ramanujan in 1913 asked whether 4, 5 and 7 are the only n for which n! + 1 is a square. In December 2026 Florent Tariolle posted a paper and a Lean development claiming yes, and Alex Berish published an independent Lean development the same week. Both lean on a height inequality from an OpenAI paper released days earlier. DeepMind's formal-conjectures marks the statement solved; the problem site does not. No mathematician has put their name to an independent reading. Everything here is open."
+   },
+   "what_happened": {
+    "spoken": "The claim was pinned from the public record: the problem page, the proof-claims thread, and every artifact the claimants made public, by commit or hash. Nothing was run. The gaps that follow are the checks still owed."
+   },
+   "implications": {
+    "rely_on": [],
+    "do_not_rely_on": [
+     {
+      "spoken": "the claimed solution as settled; nothing in it has standing yet",
+      "finding_ids": []
+     }
+    ],
+    "stop": [],
+    "new": []
+   },
+   "certainty_statement": {
+    "spoken": "Nothing is certified or accepted. Every item is open."
+   },
+   "sources": [
+    {
+     "kind": "problem",
+     "ref": "https://www.erdosproblems.com/398"
+    },
+    {
+     "kind": "arxiv",
+     "ref": "arXiv:2612.26449 \"A Lean Proof of the Brocard–Ramanujan Conjecture\" (published 2026-12, last revised 2026-12)"
+    },
+    {
+     "kind": "repo",
+     "ref": "github.com/Tariolle/brocard-ramanujan at commit 6522ae7557925a0ee732793bb2fca1a327e5e451 (2026-12-22); no licence file; 13 Lean files; no lakefile at the root"
+    },
+    {
+     "kind": "repo",
+     "ref": "github.com/alex-berish/maths at commit 514b4ccfcf7a3cea4a4215e80eda21f92a1e76de (2026-12-27); no licence file; 907 Lean files; no lakefile at the root"
+    },
+    {
+     "kind": "formal statement (third party)",
+     "ref": "github.com/google-deepmind/formal-conjectures FormalConjectures/ErdosProblems/398.lean at 017f9f77ee753c7a00de0171c9f73a19832b4e89"
+    }
+   ]
+  }
+ ],
+ "cycles": [
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos398-2026-12",
+   "pod": "DEBRIEF-math-erdos398",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "cycle": 0,
+   "dated": "2026-12-14 to 2026-12-28",
+   "kind": "replay",
+   "preregistered": {
+    "question": "What is on the public record about this claim?",
+    "rule": "no look-ahead; each event dated by its first public posting; artifacts pinned by commit or hash",
+    "predictions": [],
+    "commit": null,
+    "before_data": false
+   },
+   "outcome": {
+    "verdict": "admitted",
+    "numbers": {
+     "claims": 2,
+     "artifacts": 3
+    }
+   },
+   "spoken": "OpenAI released the paper on absolute spectral height inequalities that both developments use. Tariolle's repository reached its first complete version on standard axioms, by its own account; the problem database recorded a Lean formalisation the same day. Both developments were registered with the Palomar registry. formal-conjectures marked the statement solved, citing Tariolle's paper. The problem database reads falsifiable, with Lean, and counts no proof claim. No named independent reading is on the public record that this register could find.",
+   "finding_ids": [],
+   "gap_ids": [
+    "EG1",
+    "EG2",
+    "EG3",
+    "EG4"
+   ]
+  }
+ ],
+ "findings": [],
+ "gaps": [
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos398-2026-12",
+   "pod": "DEBRIEF-math-erdos398",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "gap_id": "EG1",
+   "title": "The Lean development has not been built or kernel-checked by anyone outside the claimant",
+   "status": "proposed",
+   "opened_cycle": 0,
+   "priority": 1,
+   "history": [],
+   "closes_with": [
+    {
+     "what": "a pre-registered rerun: fetch at the pinned commit, build, confirm no sorry or admit, print the axioms",
+     "kind": "rerun",
+     "external": true,
+     "who_could_act": "anyone with a machine and a few hours"
+    }
+   ],
+   "spoken": "The claimant reports a Lean development that compiles with standard axioms only. Nobody outside the claimant has reported building it.",
+   "ask": {
+    "spoken": "A rerun of the Lean build on an independent machine, written down first."
+   },
+   "expected_signal": "a rerun cycle reporting build exit status, the sorry/admit scan and the axiom list for the main theorem",
+   "resolution_by": "none registered"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos398-2026-12",
+   "pod": "DEBRIEF-math-erdos398",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "gap_id": "EG2",
+   "title": "Do the formal statements say what the problem asks?",
+   "status": "proposed",
+   "opened_cycle": 0,
+   "priority": 2,
+   "history": [],
+   "closes_with": [
+    {
+     "what": "a machine comparison of the claimant's main theorem with the third-party formal statement Erdos398.erdos_398 in google-deepmind/formal-conjectures, then a human read of any difference",
+     "kind": "trace",
+     "external": true,
+     "who_could_act": "anyone who can read Lean; the two statements are public"
+    },
+    {
+     "what": "two independent mathematicians read the formal statement against the problem as posed and sign, or refuse",
+     "kind": "read",
+     "external": true,
+     "who_could_act": "a mathematician in the problem's area, about an hour with a reading guide"
+    }
+   ],
+   "spoken": "A Lean check establishes that the formal statement follows from its hypotheses. Whether that formal statement is the problem Erdős posed is a separate question that a person has to answer. A third-party formalization of the problem statement exists, so part of this can be compared by machine.",
+   "ask": {
+    "spoken": "A reading of the formal statement against the problem as posed, by someone who did not write it."
+   },
+   "expected_signal": "a trace cycle and two signed read cycles, or a refusal naming the difference",
+   "resolution_by": "none registered"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos398-2026-12",
+   "pod": "DEBRIEF-math-erdos398",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "gap_id": "EG3",
+   "title": "No independent mathematician has reported reading the proof, and there is no referee report",
+   "status": "proposed",
+   "opened_cycle": 0,
+   "priority": 3,
+   "history": [],
+   "closes_with": [
+    {
+     "what": "a read cycle by a mathematician in the area who is not an author, signing or refusing each main step",
+     "kind": "read",
+     "external": true,
+     "who_could_act": "a mathematician in the problem's area"
+    },
+    {
+     "what": "a referee report or journal acceptance, recorded by date",
+     "kind": "measurement",
+     "external": true,
+     "who_could_act": "a journal; the record notes the date when it happens"
+    }
+   ],
+   "spoken": "The claim is listed on the problem's page, which states that appearing there is no guarantee of correctness and that nobody associated with the site has examined it. No independent reading is on the public record.",
+   "ask": {
+    "spoken": "Someone in the field reads it and says, under their name, what holds and what does not."
+   },
+   "expected_signal": "a signed or refused read cycle; a dated referee report",
+   "resolution_by": "none registered"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos398-2026-12",
+   "pod": "DEBRIEF-math-erdos398",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "gap_id": "EG4",
+   "title": "The claim depends on an unrefereed height inequality from OpenAI's December 2026 release",
+   "status": "proposed",
+   "opened_cycle": 0,
+   "priority": 4,
+   "history": [],
+   "closes_with": [
+    {
+     "what": "a named reading of the height inequality and its Lean statement, or a standing reached on the abc record that covers it",
+     "kind": "read",
+     "external": true,
+     "who_could_act": "a number theorist; whoever closes the gaps on the abc record"
+    }
+   ],
+   "spoken": "Both developments take a spectral height inequality from OpenAI's Lean library, part of the same family as its claimed proof of the abc conjecture. Nobody has put their name to a reading of that input.",
+   "ask": {
+    "spoken": "a named reading of the height inequality and its Lean statement, or a standing reached on the abc record that covers it"
+   },
+   "expected_signal": "a read cycle on the inequality, or a cycle here citing the abc record",
+   "resolution_by": "none registered"
+  }
+ ],
+ "anomalies": [],
+ "background": [
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos398-2026-12",
+   "pod": "DEBRIEF-math-erdos398",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "term": "Erdős Problem #398",
+   "spoken": "Are n = 4, 5 and 7 the only positive whole numbers for which n! + 1 is a perfect square? The three known cases are 25, 121 and 5041. Overholt showed in 1993 that a weak form of the abc conjecture gives finitely many solutions.",
+   "source": "https://www.erdosproblems.com/398"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos398-2026-12",
+   "pod": "DEBRIEF-math-erdos398",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "term": "Proof claims on erdosproblems.com",
+   "spoken": "The site lets anyone list a claimed proof. Its own text says that appearing there is no guarantee of correctness and does not mean anyone associated with the site has examined it. A listed claim is where checking starts, not where it ends.",
+   "source": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000178"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos398-2026-12",
+   "pod": "DEBRIEF-math-erdos398",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "term": "The claim by Florent Tariolle",
+   "spoken": "For a solution with n at least 15 the two halves of the square root's neighbours multiply to n!/4. The argument applies OpenAI's spectral height inequality in two orientations and adds the bounds, which forces n below one million. Every remaining n from 8 up is then excluded by a certificate: a prime congruent to 3 modulo 4 for which n! + 1 is minus a square, checked inside Lean. The repository records a rebuild and statement comparison by a third-party site, described there as an AI-assisted review, and a registration with the Palomar registry. An earlier version relied on native_decide; the current one is reported not to.",
+   "source": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000178"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos398-2026-12",
+   "pod": "DEBRIEF-math-erdos398",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "term": "The claim by Alex Berish (Azerite Labs)",
+   "spoken": "An independent Lean development of the same answer, stated both as the set of n and as the list of pairs. By Tariolle's account it also applies the inequality in both orientations and uses a weight of period twelve to handle primes of small multiplicity.",
+   "source": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000163"
+  }
+ ],
+ "sessions": []
+}
